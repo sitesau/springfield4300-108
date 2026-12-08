@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1151,
+  "structure": "umbrella",
+  "slug": "springfield4300-108",
+  "project": "greater-springfield-business-directory-checklist-97d42a874f091c",
+  "parent_t1_ref": "springfield4300-153",
+  "node_role": "feeder",
+  "money_target": "springfield4300.com.au",
+  "primary_kw": "greater springfield business directory checklist",
+  "intended_url": "http://greater-springfield-business-directory-checklist-97d42a874f091c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "690145c7b807af1b",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/greater-springfield-business-directory-44db1ca0d00070e982bfe790/",
+      "anchor": "Greater Springfield Business Directory: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
